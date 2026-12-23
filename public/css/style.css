@@ -1,6 +1,6 @@
 /* ==========================================================================
    CCCGJ — Modern Theme
-   Fonts are loaded via <link> in base.html (Plus Jakarta Sans, Fraunces,
+   Fonts are loaded via <link> in base.html (Plus Jakarta Sans, Lora,
    Noto Sans SC / Noto Serif SC).
    ========================================================================== */
 
@@ -27,7 +27,7 @@
   /* Type */
   --font-main: "Plus Jakarta Sans", "Noto Sans SC", system-ui, -apple-system,
     "Segoe UI", sans-serif;
-  --font-heading: "Fraunces", "Noto Serif SC", Georgia, serif;
+  --font-heading: "Lora", "Noto Serif SC", Georgia, serif;
 
   /* Layout */
   --max-width: 1200px;
